@@ -117,12 +117,12 @@
 
 </g>
 
-<path d="M 195.000,120.000 A 115,115 0 0 1 304.371,270.537 L 266.329,258.176 A 75,75 0 0 0 195.000,160.000 Z" fill="url(#grad-blue)"/>
-<path d="M 304.371,270.537 A 115,115 0 0 1 195.000,350.000 L 195.000,310.000 A 75,75 0 0 0 266.329,258.176 Z" fill="url(#grad-amber)"/>
-<path d="M 195.000,350.000 A 115,115 0 0 1 85.629,270.537 L 123.671,258.176 A 75,75 0 0 0 195.000,310.000 Z" fill="url(#grad-yellow)"/>
-<path d="M 85.629,270.537 A 115,115 0 0 1 85.629,199.463 L 123.671,211.824 A 75,75 0 0 0 123.671,258.176 Z" fill="url(#grad-indigo)"/>
-<path d="M 85.629,199.463 A 115,115 0 0 1 127.405,141.963 L 150.916,174.324 A 75,75 0 0 0 123.671,211.824 Z" fill="url(#grad-orange)"/>
-<path d="M 127.405,141.963 A 115,115 0 0 1 195.000,120.000 L 195.000,160.000 A 75,75 0 0 0 150.916,174.324 Z" fill="url(#grad-purple)"/>
+<path d="M 195.000,120.000 A 115,115 0 0 1 307.117,260.590 L 268.120,251.689 A 75,75 0 0 0 195.000,160.000 Z" fill="url(#grad-blue)"/>
+<path d="M 307.117,260.590 A 115,115 0 0 1 244.897,338.611 L 227.541,302.573 A 75,75 0 0 0 268.120,251.689 Z" fill="url(#grad-amber)"/>
+<path d="M 244.897,338.611 A 115,115 0 0 1 145.103,338.611 L 162.459,302.573 A 75,75 0 0 0 227.541,302.573 Z" fill="url(#grad-yellow)"/>
+<path d="M 145.103,338.611 A 115,115 0 0 1 82.883,260.590 L 121.880,251.689 A 75,75 0 0 0 162.459,302.573 Z" fill="url(#grad-indigo)"/>
+<path d="M 82.883,260.590 A 115,115 0 0 1 105.089,163.299 L 136.363,188.238 A 75,75 0 0 0 121.880,251.689 Z" fill="url(#grad-orange)"/>
+<path d="M 105.089,163.299 A 115,115 0 0 1 195.000,120.000 L 195.000,160.000 A 75,75 0 0 0 136.363,188.238 Z" fill="url(#grad-purple)"/>
 
 <circle cx="195" cy="235"
         r="52"
@@ -136,7 +136,7 @@
       font-size="18"
       font-weight="700"
       font-family="system-ui, -apple-system, sans-serif">
-    10
+    7
 </text>
 
 <text x="195" y="250"
@@ -168,7 +168,7 @@
             fill="#94a3b8"
             font-size="13"
             font-family="system-ui, sans-serif">
-        3 repos
+        2 repos
       </text>
 
     </g>
@@ -192,7 +192,7 @@
             fill="#94a3b8"
             font-size="13"
             font-family="system-ui, sans-serif">
-        2 repos
+        1 repo
       </text>
 
     </g>
@@ -208,7 +208,7 @@
             font-size="14"
             font-weight="600"
             font-family="system-ui, sans-serif">
-        CSS
+        C
       </text>
 
       <text x="215" y="12"
@@ -216,7 +216,7 @@
             fill="#94a3b8"
             font-size="13"
             font-family="system-ui, sans-serif">
-        2 repos
+        1 repo
       </text>
 
     </g>
@@ -232,7 +232,7 @@
             font-size="14"
             font-weight="600"
             font-family="system-ui, sans-serif">
-        C
+        Makefile
       </text>
 
       <text x="215" y="12"
@@ -256,7 +256,7 @@
             font-size="14"
             font-weight="600"
             font-family="system-ui, sans-serif">
-        Makefile
+        CSS
       </text>
 
       <text x="215" y="12"
