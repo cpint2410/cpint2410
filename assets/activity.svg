@@ -222,7 +222,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-04: 0 public events</title>
+        <title>2026-11-06: 0 public events</title>
 
       </rect>
 
@@ -248,7 +248,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-05: 0 public events</title>
+        <title>2026-11-07: 0 public events</title>
 
       </rect>
 
@@ -257,58 +257,6 @@
 
     <g class="bar-group d-3"
        transform="translate(87, 70)">
-
-      <rect class="activity-bg-bar"
-            x="0"
-            y="0"
-            width="15"
-            height="102"
-            rx="4"
-            fill="#151b23"/>
-
-      <rect class="bar-anim"
-            x="0"
-            y="98.00"
-            width="15"
-            height="2.00"
-            rx="4"
-            fill="#30363d">
-
-        <title>2026-11-06: 0 public events</title>
-
-      </rect>
-
-    </g>
-    
-
-    <g class="bar-group d-4"
-       transform="translate(113, 70)">
-
-      <rect class="activity-bg-bar"
-            x="0"
-            y="0"
-            width="15"
-            height="102"
-            rx="4"
-            fill="#151b23"/>
-
-      <rect class="bar-anim"
-            x="0"
-            y="98.00"
-            width="15"
-            height="2.00"
-            rx="4"
-            fill="#30363d">
-
-        <title>2026-11-07: 0 public events</title>
-
-      </rect>
-
-    </g>
-    
-
-    <g class="bar-group d-5"
-       transform="translate(139, 70)">
 
       <rect class="activity-bg-bar"
             x="0"
@@ -333,8 +281,8 @@
     </g>
     
 
-    <g class="bar-group d-6"
-       transform="translate(165, 70)">
+    <g class="bar-group d-4"
+       transform="translate(113, 70)">
 
       <rect class="activity-bg-bar"
             x="0"
@@ -353,6 +301,58 @@
             fill="url(#bar-grad)">
 
         <title>2026-11-09: 9 public events</title>
+
+      </rect>
+
+    </g>
+    
+
+    <g class="bar-group d-5"
+       transform="translate(139, 70)">
+
+      <rect class="activity-bg-bar"
+            x="0"
+            y="0"
+            width="15"
+            height="102"
+            rx="4"
+            fill="#151b23"/>
+
+      <rect class="bar-anim"
+            x="0"
+            y="98.00"
+            width="15"
+            height="2.00"
+            rx="4"
+            fill="#30363d">
+
+        <title>2026-11-10: 0 public events</title>
+
+      </rect>
+
+    </g>
+    
+
+    <g class="bar-group d-6"
+       transform="translate(165, 70)">
+
+      <rect class="activity-bg-bar"
+            x="0"
+            y="0"
+            width="15"
+            height="102"
+            rx="4"
+            fill="#151b23"/>
+
+      <rect class="bar-anim"
+            x="0"
+            y="0.00"
+            width="15"
+            height="100.00"
+            rx="4"
+            fill="url(#bar-grad)">
+
+        <title>2026-11-11: 12 public events</title>
 
       </rect>
 
@@ -378,7 +378,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-10: 0 public events</title>
+        <title>2026-11-12: 0 public events</title>
 
       </rect>
 
@@ -387,58 +387,6 @@
 
     <g class="bar-group d-8"
        transform="translate(217, 70)">
-
-      <rect class="activity-bg-bar"
-            x="0"
-            y="0"
-            width="15"
-            height="102"
-            rx="4"
-            fill="#151b23"/>
-
-      <rect class="bar-anim"
-            x="0"
-            y="0.00"
-            width="15"
-            height="100.00"
-            rx="4"
-            fill="url(#bar-grad)">
-
-        <title>2026-11-11: 12 public events</title>
-
-      </rect>
-
-    </g>
-    
-
-    <g class="bar-group d-9"
-       transform="translate(243, 70)">
-
-      <rect class="activity-bg-bar"
-            x="0"
-            y="0"
-            width="15"
-            height="102"
-            rx="4"
-            fill="#151b23"/>
-
-      <rect class="bar-anim"
-            x="0"
-            y="98.00"
-            width="15"
-            height="2.00"
-            rx="4"
-            fill="#30363d">
-
-        <title>2026-11-12: 0 public events</title>
-
-      </rect>
-
-    </g>
-    
-
-    <g class="bar-group d-10"
-       transform="translate(269, 70)">
 
       <rect class="activity-bg-bar"
             x="0"
@@ -463,8 +411,8 @@
     </g>
     
 
-    <g class="bar-group d-11"
-       transform="translate(295, 70)">
+    <g class="bar-group d-9"
+       transform="translate(243, 70)">
 
       <rect class="activity-bg-bar"
             x="0"
@@ -489,8 +437,8 @@
     </g>
     
 
-    <g class="bar-group d-12"
-       transform="translate(321, 70)">
+    <g class="bar-group d-10"
+       transform="translate(269, 70)">
 
       <rect class="activity-bg-bar"
             x="0"
@@ -515,8 +463,8 @@
     </g>
     
 
-    <g class="bar-group d-13"
-       transform="translate(347, 70)">
+    <g class="bar-group d-11"
+       transform="translate(295, 70)">
 
       <rect class="activity-bg-bar"
             x="0"
@@ -535,6 +483,58 @@
             fill="url(#bar-grad)">
 
         <title>2026-11-16: 2 public events</title>
+
+      </rect>
+
+    </g>
+    
+
+    <g class="bar-group d-12"
+       transform="translate(321, 70)">
+
+      <rect class="activity-bg-bar"
+            x="0"
+            y="0"
+            width="15"
+            height="102"
+            rx="4"
+            fill="#151b23"/>
+
+      <rect class="bar-anim"
+            x="0"
+            y="98.00"
+            width="15"
+            height="2.00"
+            rx="4"
+            fill="#30363d">
+
+        <title>2026-11-17: 0 public events</title>
+
+      </rect>
+
+    </g>
+    
+
+    <g class="bar-group d-13"
+       transform="translate(347, 70)">
+
+      <rect class="activity-bg-bar"
+            x="0"
+            y="0"
+            width="15"
+            height="102"
+            rx="4"
+            fill="#151b23"/>
+
+      <rect class="bar-anim"
+            x="0"
+            y="58.33"
+            width="15"
+            height="41.67"
+            rx="4"
+            fill="url(#bar-grad)">
+
+        <title>2026-11-18: 5 public events</title>
 
       </rect>
 
@@ -560,7 +560,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-17: 0 public events</title>
+        <title>2026-11-19: 0 public events</title>
 
       </rect>
 
@@ -580,13 +580,13 @@
 
       <rect class="bar-anim"
             x="0"
-            y="58.33"
+            y="98.00"
             width="15"
-            height="41.67"
+            height="2.00"
             rx="4"
-            fill="url(#bar-grad)">
+            fill="#30363d">
 
-        <title>2026-11-18: 5 public events</title>
+        <title>2026-11-20: 0 public events</title>
 
       </rect>
 
@@ -612,7 +612,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-19: 0 public events</title>
+        <title>2026-11-21: 0 public events</title>
 
       </rect>
 
@@ -638,7 +638,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-20: 0 public events</title>
+        <title>2026-11-22: 0 public events</title>
 
       </rect>
 
@@ -664,7 +664,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-21: 0 public events</title>
+        <title>2026-11-23: 0 public events</title>
 
       </rect>
 
@@ -690,7 +690,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-22: 0 public events</title>
+        <title>2026-11-24: 0 public events</title>
 
       </rect>
 
@@ -710,13 +710,13 @@
 
       <rect class="bar-anim"
             x="0"
-            y="98.00"
+            y="41.67"
             width="15"
-            height="2.00"
+            height="58.33"
             rx="4"
-            fill="#30363d">
+            fill="url(#bar-grad)">
 
-        <title>2026-11-23: 0 public events</title>
+        <title>2026-11-25: 7 public events</title>
 
       </rect>
 
@@ -742,7 +742,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-24: 0 public events</title>
+        <title>2026-11-26: 0 public events</title>
 
       </rect>
 
@@ -762,13 +762,13 @@
 
       <rect class="bar-anim"
             x="0"
-            y="41.67"
+            y="98.00"
             width="15"
-            height="58.33"
+            height="2.00"
             rx="4"
-            fill="url(#bar-grad)">
+            fill="#30363d">
 
-        <title>2026-11-25: 7 public events</title>
+        <title>2026-11-27: 0 public events</title>
 
       </rect>
 
@@ -794,7 +794,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-26: 0 public events</title>
+        <title>2026-11-28: 0 public events</title>
 
       </rect>
 
@@ -820,7 +820,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-27: 0 public events</title>
+        <title>2026-11-29: 0 public events</title>
 
       </rect>
 
@@ -846,7 +846,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-28: 0 public events</title>
+        <title>2026-11-30: 0 public events</title>
 
       </rect>
 
@@ -872,7 +872,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-29: 0 public events</title>
+        <title>2026-12-01: 0 public events</title>
 
       </rect>
 
@@ -898,7 +898,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-11-30: 0 public events</title>
+        <title>2026-12-02: 0 public events</title>
 
       </rect>
 
@@ -924,7 +924,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-12-01: 0 public events</title>
+        <title>2026-12-03: 0 public events</title>
 
       </rect>
 
@@ -950,7 +950,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-12-02: 0 public events</title>
+        <title>2026-12-04: 0 public events</title>
 
       </rect>
 
@@ -976,7 +976,7 @@
             rx="4"
             fill="#30363d">
 
-        <title>2026-12-03: 0 public events</title>
+        <title>2026-12-05: 0 public events</title>
 
       </rect>
 
